@@ -1,2 +1,2 @@
 # my_first_repo
-This is my first reposo.ty github
+This is my first reposotory github
